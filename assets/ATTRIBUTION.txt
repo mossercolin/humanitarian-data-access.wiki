@@ -1,0 +1,21 @@
+HDA Wiki visual material - baseline v0.4.1, 14 October 2026
+
+1. github-release-location.png
+Source: the public GitHub repository screenshot supplied by Lucas for this
+Wiki conversation on 14 October 2026. The image is a crop of the Releases
+section only. No interface elements, release labels or results were generated
+or substituted. The timestamp is historical, not a live status indicator.
+GitHub interface design and marks remain third-party material. Inclusion is
+for explanatory documentation and does not imply GitHub endorsement.
+
+2. Mermaid diagrams embedded in the Markdown pages
+Original explanatory diagrams prepared for HDA documentation. They are
+schematic explanations of documented workflows and technical release stages,
+not captured executions, statistical charts, or evidence of live access.
+Text equivalents accompany each diagram. No photographs, generated disaster
+scenes, third-party illustrations, maps or private evidence assets are used.
+
+Original HDA Wiki prose and explanatory diagrams are distributed under the
+project's Apache License 2.0. Third-party material retains its own rights and
+terms. LICENSE contains the Apache License text. Data-source terms are
+separate from the software/documentation license.
